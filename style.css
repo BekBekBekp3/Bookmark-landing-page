@@ -1,0 +1,589 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'Rubik', sans-serif;
+}
+
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.header{
+        padding-block: 30px;
+    padding-inline: 90px;
+}
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-inline: 90px;
+    padding-top: 60px;
+}
+
+.navbar .nav-links{
+    display: flex;
+    gap: 3rem;
+    list-style: none;
+}
+
+.navbar .nav-links li a{
+    text-decoration: none;
+}
+
+.navbar .nav-links .btn-login{
+    padding: 10px 20px;
+    background-color: hsl(0, 94%, 66%);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 5px;
+}
+
+.navbar .nav-links .btn-login:hover{
+    background-color: #fff;
+    color: hsl(0, 94%, 66%);
+    border: 1px solid hsl(0, 94%, 66%);
+
+}
+
+.section-1.header,
+.section-4.header{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    padding-top: 90px;
+}
+
+.section-1.header .section-1-content,
+.section-4.header .section-4-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+}
+
+.section-1.header .section-1-content h1,
+.section-4.header .section-4-content h1{
+    font-size: 3rem;
+    font-weight: 500;
+    color: hsl(229, 31%, 21%);
+}
+
+.section-1.header .section-1-content p,
+.section-4.header .section-4-content p{
+    font-size: 1rem;
+    color: hsl(229, 8%, 60%);
+    max-width: 475px;
+}
+
+.section-1.header .section-1-content .section-1-btns{
+    display: flex;
+    gap: 20px;
+}
+
+.section-1.header .section-1-content .section-1-btns .btn,
+.section-4.header .section-4-content .section-4-btns .btn,
+.section-8.faq .section-8-content .btn-more-info{
+    padding: 15px 25px;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+    box-shadow: #a8a8a8 0px 3px 7px;
+    font-weight: 500;
+}
+
+.section-1.header .section-1-content .section-1-btns .btn-chrome,
+.section-4.header .section-4-content .section-4-btns .btn-chrome,
+.section-8.faq .section-8-content .btn-more-info{
+    background-color: hsl(231, 69%, 60%);
+    color: hsl(0, 0%, 97%);
+}
+
+.section-1.header .section-1-content .section-1-btns .btn-firefox{
+    color: hsl(229, 31%, 21%);
+}
+
+.section-1.header::before{
+        content: "";
+    position: absolute;
+    width: 910px;
+    height: 350px;
+    background-color: hsl(231, 69%, 60%);
+    border-radius: 27%;
+    top: 312px;
+    right: -400px;
+    z-index: -1;
+}
+
+.section-1.header .section-1-img{
+    position: relative;
+}
+
+.section-1.header .section-1-img img{
+    position: relative;
+    z-index: 1;
+    max-width: 100%;
+    display: block;
+}
+
+
+.section-2.header .section-2-content{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 60px;
+}
+
+.section-2.header .section-2-content h2{
+    color: hsl(229, 31%, 21%);
+    font-size: 35px;
+    font-weight: 500;
+}
+
+.section-2.header .section-2-content p{
+    max-width: 470px;
+    text-align: center;
+    color: hsl(229, 8%, 60%);
+}
+
+.section-3.header .section-3-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 60px;
+
+}
+
+.section-3.header .section-3-content span{
+    padding-bottom: 20px;
+    cursor: pointer;
+    color: hsl(229, 8%, 60%);
+    position: relative;
+    border-bottom: 1px solid hsl(229, 8%, 60%);
+    transition: color 0.3s ease;
+}
+
+.section-3.header .section-3-content span{
+    padding-bottom: 20px;
+    cursor: pointer;
+    color: hsl(229, 8%, 60%);
+    position: relative;
+    transition: color 0.3s ease;
+}
+
+.section-3.header .section-3-content span::after{
+    content: "";
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background-color: hsl(231, 69%, 60%);
+    transform: scaleX(0);
+    transition: transform 0.3s ease;
+}
+
+.section-3.header .section-3-content span:hover{
+    color: hsl(229, 31%, 21%);
+}
+
+.section-3.header .section-3-content span.active{
+    color: hsl(229, 31%, 21%);
+}
+
+.section-3.header .section-3-content span.active::after{
+    transform: scaleX(1);
+}
+
+
+
+.section-4.header{
+    padding-top: 20px !important;
+    padding-bottom: 60px;
+}
+
+.section-4.header .section-4-content{
+    order: 2;
+}
+
+.section-4.header::before{
+    content: "";
+    position: absolute;
+    width: 947px;
+    height: 350px;
+    background-color: hsl(231, 69%, 60%);
+    border-radius: 27%;
+    top: 1350px;
+    left: -400px;
+    z-index: -1;
+}
+
+.section-5.header .section-5-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section-5.header .section-5-content h3{
+    font-size: 25px;
+    font-weight: 500;
+    color: hsl(229, 31%, 21%);
+}
+
+.section-5.header .section-5-content p{
+    max-width: 480px;
+    text-align: center;
+    color: hsl(229, 8%, 60%);
+}
+
+.section-6.header .section-6-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 60px;
+    gap: 20px;
+}
+
+.section-6.header .section-6-content .tab-1,
+.section-6.header .section-6-content .tab-2,
+.section-6.header .section-6-content .tab-3{
+    box-shadow: #dfdcdc 0px 3px 7px;
+    padding-block: 40px;
+    padding-inline: 40px;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    height: 300px;
+}
+
+.section-6.header .section-6-content .tab-1.inner-wrapper,
+.section-6.header .section-6-content .tab-2.inner-wrapper,
+.section-6.header .section-6-content .tab-3.inner-wrapper{
+    box-shadow: none;
+    padding: 0;
+    gap: 10px;
+}
+
+.section-6.header .section-6-content .tab-1 img,
+.section-6.header .section-6-content .tab-2 img,
+.section-6.header .section-6-content .tab-3 img{
+    width: 90px;
+}
+
+.section-6.header .section-6-content .tab-1 .btn,
+.section-6.header .section-6-content .tab-2 .btn,
+.section-6.header .section-6-content .tab-3 .btn{
+    background-color: hsl(231, 69%, 60%);
+    color: hsl(0, 0%, 97%);
+    padding: 10px 25px;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+.section-6.header .section-6-content{
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-bottom: 60px;
+    gap: 20px;
+}
+
+.section-6.header .section-6-content .tab-2{
+    margin-top: 40px;
+}
+
+.section-6.header .section-6-content .tab-3{
+    margin-top: 80px;
+}
+
+.section-7.header .section-7-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.section-7.header .section-7-content h3{
+    font-size: 23px;
+    font-weight: 500;
+    color: hsl(229, 31%, 21%);
+}
+
+.section-7.header .section-7-content p{
+    max-width: 480px;
+    text-align: center;
+    color: hsl(229, 8%, 60%);
+    font-size: 16px;
+}
+
+.section-8.faq .section-8-content,
+.section-9.header .section-9-content{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 20px;
+    padding-bottom: 60px;
+}
+
+.section-8.faq .section-8-content .faq{
+    border-bottom: solid 1px hsl(229, 8%, 60%);
+    width: 100%;
+    max-width: 500px;
+    padding-block: 20px;
+}
+
+.section-8.faq .section-8-content .faq p{
+    display: none;
+}
+
+.section-8.faq .section-8-content .faq .header-wrapper{
+    display: flex;
+    justify-content: space-between;
+}
+
+.section-8.faq .section-8-content .faq .header-wrapper h4{
+    color: hsl(229, 31%, 21%);
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.section-8.faq .section-8-content .btn-more-info{
+    box-shadow: none;
+}
+
+.section-8.faq .section-8-content .faq{
+    cursor: pointer;
+}
+
+.section-8.faq .section-8-content .faq .header-wrapper:hover h4{
+    color: hsl(0, 94%, 66%);
+}
+
+.section-8.faq .section-8-content .faq.active p{
+    display: block;
+    margin-top: 15px;
+}
+
+.section-8.faq .section-8-content .faq .header-wrapper .open{
+    transition: transform 0.3s ease;
+}
+
+.section-8.faq .section-8-content .faq.active .header-wrapper .open{
+    transform: rotate(180deg);
+}
+
+.section-8.faq .section-8-content .faq .header-wrapper .open svg path{
+    transition: stroke 0.3s ease;
+}
+
+.section-8.faq .section-8-content .faq.active .header-wrapper .open svg path{
+    stroke: hsl(0, 94%, 66%);
+}
+
+.section-9.header{
+    background-color: hsl(231, 69%, 60%);
+    color: #fff;
+    padding-block: 60px !important;
+}
+
+.section-9.header .section-9-content{
+    padding-bottom: 0 !important;
+    gap: 40px;
+}
+
+.section-9.header .section-9-content h3{
+    font-size: 12px;
+    letter-spacing: 5px;
+    font-weight: 400;
+    text-transform: uppercase;
+}
+
+.section-9.header .section-9-content p{
+    font-size: 28px;
+    max-width: 400px;
+    text-align: center;
+    font-weight: 500;
+}
+
+.section-9.header .section-9-content .section-9-btns input{
+    box-shadow: none;
+    padding: 13px 25px;
+    font-weight: 500;
+    border-radius: 5px;
+}
+
+.section-9.header .section-9-content .section-9-btns .btn-contact{
+    background-color: hsl(0, 94%, 66%);
+    padding: 13px 25px;
+    border-radius: 5px;
+}
+
+.footer-content{
+    background-color:hsl(229, 31%, 21%);
+    padding-inline: 90px;
+    padding-block: 40px;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer-content .footer-start{
+    display: flex;
+    gap: 50px;
+}
+
+.footer-content .footer-start a{
+    color: #fff;
+    text-decoration: none;
+}
+
+.footer-content .footer-end{
+    display: flex;
+    gap: 40px;
+}
+
+.section-1.header .section-1-content .section-1-btns .btn:hover,
+.section-4.header .section-4-content .section-4-btns .btn:hover,
+.section-6.header .section-6-content .tab-1 .btn:hover,
+.section-6.header .section-6-content .tab-2 .btn:hover,
+.section-6.header .section-6-content .tab-3 .btn:hover{
+    background-color: #fff;
+    border: 1px solid hsl(231, 69%, 60%);
+    color: hsl(231, 69%, 60%);
+}
+
+.section-4.header .section-4-img img {
+    max-width: 100%;
+    display: block;
+}
+
+@media screen and (max-width: 375px) {
+
+    .navbar,
+    .header {
+        padding-inline: 24px;
+    }
+
+    .navbar {
+        padding-top: 24px;
+    }
+
+    .navbar .nav-links {
+        display: none; /* skal erstattes med burger-menu senere */
+    }
+
+    /* Section 1 + 4: fra 2 kolonner til 1 */
+    .section-1.header,
+    .section-4.header {
+        grid-template-columns: 1fr;
+        padding-top: 40px;
+        text-align: center;
+    }
+
+     .section-4.header{
+        gap: 60px;
+     }
+
+    .section-1.header .section-1-content,
+    .section-4.header .section-4-content {
+        align-items: center;
+        text-align: center;
+        order: 2; /* tekst under billedet, som på billedet */
+    }
+
+    .section-1.header .section-1-img,
+    .section-4.header .section-4-img {
+        order: 1;
+    }
+
+    .section-1.header .section-1-content h1,
+    .section-4.header .section-4-content h1 {
+        font-size: 1.8rem;
+    }
+
+    .section-1.header .section-1-content .section-1-btns,
+    .section-4.header .section-4-content .section-4-btns {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .section-1.header .section-1-content .section-1-btns .btn,
+    .section-4.header .section-4-content .section-4-btns .btn {
+        width: 100%;
+    }
+
+    /* Blobs: mindre og repositioneret til mobil, ikke fjernet */
+    .section-1.header::before {
+        width: 250px;
+        height: 150px;
+        top: 149px;
+        right: -120px;
+    }
+
+    .section-4.header::before {
+        width: 250px;
+        height: 200px;
+        top: 1245px;
+        bottom: -60px;
+        left: -120px;
+    }
+
+    /* Section 3 tabs: stack i stedet for i række */
+    .section-3.header .section-3-content {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    /* Section 6: browser-kort stacket i stedet for side om side */
+    .section-6.header .section-6-content {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+    }
+
+    .section-6.header .section-6-content .tab-2,
+    .section-6.header .section-6-content .tab-3 {
+        margin-top: 0;
+    }
+
+    /* FAQ og bund-sektioner: mindre padding */
+    .section-8.faq .section-8-content .faq,
+    .section-9.header .section-9-content {
+        max-width: 100%;
+        padding-inline: 16px;
+    }
+
+    .section-9.header .section-9-content .section-9-btns {
+        flex-direction: column;
+        width: 100%;
+        gap: 12px;
+        display: flex;
+    }
+
+    .section-9.header .section-9-content .section-9-btns input,
+    .section-9.header .section-9-content .section-9-btns .btn-contact {
+        width: 100%;
+    }
+
+    /* Footer: stack i stedet for space-between */
+    .footer-content {
+        flex-direction: column;
+        gap: 30px;
+        align-items: center;
+        text-align: center;
+        padding-inline: 24px;
+    }
+
+    .footer-content .footer-start {
+        flex-direction: column;
+        align-items: center;
+        gap: 16px;
+    }
+}
